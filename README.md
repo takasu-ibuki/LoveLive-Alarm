@@ -1,33 +1,88 @@
-# ラブライブ！アラーム
+<p align="center">
+  <strong>●&nbsp;日本語</strong> &nbsp; <a href="docs/README.zh-CN.md">简体中文</a> &nbsp; <a href="docs/README.zh-TW.md">繁體中文</a> &nbsp; <a href="docs/README.ko.md">한국어</a><br>
+  <a href="docs/README.en-US.md">English&nbsp;Simplified</a> &nbsp; <a href="docs/README.en-GB.md">English&nbsp;Traditional</a> &nbsp; <a href="docs/README.th.md">ไทย</a><br>
+  <a href="docs/README.vi.md">Tiếng&nbsp;Việt</a> &nbsp; <a href="docs/README.ms.md">Bahasa&nbsp;Melayu</a> &nbsp; <a href="docs/README.id.md">Bahasa&nbsp;Indonesia</a>
+</p>
 
-**[Android 版をダウンロード · 下载 APK · Download APK](https://github.com/takasu-ibuki/LoveLive-Alarm/releases/download/v3.3/LoveLive-Alarm-3.3.apk)**　 [リリース一覧 · 所有版本 · All releases](https://github.com/takasu-ibuki/LoveLive-Alarm/releases)
+![ラブライブ！アラーム — μ’s · Aqours · 虹ヶ咲 · Liella! · 蓮ノ空](docs/images/morning.jpg)
 
-Android 11 以上 · オフライン対応 · 日本語ボイス
+<h2 align="center">明日の朝、誰の「おはよう」が聞きたい？</h2>
 
-## 日本語
+<p align="center"><b>Android 11+</b> &nbsp;·&nbsp; 5グループ・52人 &nbsp;·&nbsp; 日本語ボイス &nbsp;·&nbsp; オフライン対応</p>
 
-明日の朝は、誰に起こしてもらいますか？ μ’s、Aqours、虹ヶ咲、Liella!、蓮ノ空の52人から選べます。1分以上の目覚ましボイスが各メンバーに4種類。出かける時間や休憩には、短いお知らせも使えます。
+<p align="center">
+  <a href="https://github.com/takasu-ibuki/LoveLive-Alarm/releases/download/v3.3/LoveLive-Alarm-3.3.apk"><img src="docs/images/apk-ja.png" width="246" alt="APKをダウンロード · v3.3"></a><br>
+  <a href="https://github.com/takasu-ibuki/LoveLive-Alarm/releases/download/v3.3/LoveLive-Alarm-3.3.apk">LoveLive-Alarm-3.3.apk</a> &nbsp;·&nbsp; <a href="https://github.com/takasu-ibuki/LoveLive-Alarm/releases">リリース一覧</a>
+</p>
 
-1. 上のリンクから APK をインストールし、ホーム右上の歯車から「機種別の設定ガイド」を開きます。
-2. 「10秒後にテスト」を押して画面をロックします。鳴ったら「あと5分」を押してもう一度画面をロックし、5分後にも鳴ることを確かめてください。
-3. ホームでメンバーを選んでアラームを追加し、時刻、曜日、ボイスを選んで保存します。
+ダウンロードした APK を開いてインストールします。表示言語はホーム右上の歯車 → <b>言語</b> から変更できます。どの言語を選んでもボイスは日本語です。
 
-試聴にはメディア音量、実際のアラームにはアラーム音量が使われます。
+## ☀️ 平日の朝7時、穂乃果に起こしてもらう
 
-## 中文
+> 「さっきから、すっごくいいにおいしない？ ……しない？　あれぇ。」まだ夢の中にいるのは、穂乃果のほうかも。
 
-五团 52 位成员，每人有四段超过一分钟的叫醒语音，另有五类日常短提醒。安装后，点首页右上角的齿轮，选择「言語」切换界面语言。
+![ホーム → 平日 → ボイスを選ぶ](docs/images/guide-ja.jpg)
 
-请先查看「各品牌手机设置」。点「10秒后试响」并锁屏，响铃后点「再睡5分钟」，再次锁屏，确认五分钟后能再响。回到首页，选好成员、时间、重复日期和语音后保存。试听用媒体音量，响铃用闹钟音量。
+1. ホームで <b>μ’s → 高坂 穂乃果</b> を選び、<b>アラーム追加</b> をタップ。
+2. 時刻を上下に動かして <b>午前7時</b> に合わせ、<b>平日</b> を選びます。
+3. <b>ボイスを選ぶ</b> で <b>01「いいにおい」</b> を試聴。<b>このボイスに決定</b> を押したら、編集画面で <b>この時間で保存</b> をタップします。
 
-## English
+## 🔔 本番の前に、画面をロックして試そう
 
-Choose from 52 members across five groups. Each has four wake-up recordings over a minute long, plus five types of short reminders. The voices are in Japanese. Tap the gear on the home screen and select **言語** to change the display language.
+1. 歯車から <b>機種別の設定ガイド</b> を開き、お使いの機種の設定を確認。正確なアラームと通知を許可します。
+2. 設定に戻り、<b>10秒後にテスト</b> を押して画面をロック。鳴ったら <b>あと5分</b> を押し、もう一度ロックして、5分後にまた鳴るか確かめてください。
 
-Check the setup guide for your phone. Start the 10-second test and lock the screen. When the alarm rings, snooze for five minutes and lock the screen again to check that it rings a second time. Previews use media volume. Alarms use alarm volume.
+<details>
+<summary><b>鳴らないとき・スヌーズだけ取り消したいとき</b></summary>
+
+<b>音が聞こえない</b>　試聴はメディア音量、実際のアラームはアラーム音量です。サイレント モードとイヤホンの接続も確認してください。
+
+<b>時刻を過ぎても鳴らない</b>　歯車 → <b>予定と履歴</b> で次の時刻と履歴を確認。自動起動や電池の制限を見直したら、<b>アラームを再登録</b> でもう一度登録し、テストしてください。
+
+<b>もう起きた！</b>　一覧のスイッチから <b>スヌーズだけ解除</b> を選べば、次回の予定はそのままです。スヌーズの間隔は3分、5分、10分、15分から選べます。押した時点からカウントが始まります。
+
+</details>
+
+## 🎧 朝からおやすみまで
+
+一人につき、1分以上の目覚ましボイスが4種類、短いお知らせが5種類。下の時刻は一例です。好きな時間に、好きなメンバーで一つずつ設定できます。
+
+| 時刻 | メンバー | ボイスのひとこま |
+| :---: | :--- | :--- |
+| **07:00** | 凛 | **おはよう** · 布団から先に出たほうが勝ち！ でも、凛はもう出ていて……。 |
+| **07:05** | 凛 | **スヌーズ** · 5分スヌーズしたら「またお布団にもぐったにゃ！」 |
+| **08:10** | 千歌 | **お出かけ** · バス停まで一緒に。歩きながら聞いてほしい話があるみたい。 |
+| **10:00** | 梨子 | **集中** · 真っ白な紙の隅に、まずは小さく日付だけ。 |
+| **12:30** | かのん | **休憩** · 窓際の席で、道行く人を眺めながらひと休み。 |
+| **17:30** | 歩夢 | **約束** · そろそろ、いつもあなたから連絡が来る時間。 |
+| **22:30** | 花帆 | **おやすみ** · 今話し始めたら朝になっちゃう。続きは明日。 |
+
+## 🌸 52人のメンバー
+
+![52人のメンバー — μ’s 9 · Aqours 9 · 虹ヶ咲 12 · Liella! 11 · 蓮ノ空 11](docs/images/members.jpg)
+
+ホームでお気に入りのメンバーを選んで <b>ホームに設定</b> をタップ。優木せつ菜は <b>A / B</b> のボイスを選べます。
+
+<details>
+<summary><b>グループ別に名前を見る</b></summary>
+
+**μ’s (9)**<br>
+高坂 穂乃果 · 絢瀬 絵里 · 南 ことり · 園田 海未 · 星空 凛 · 西木野 真姫 · 東條 希 · 小泉 花陽 · 矢澤 にこ
+
+**Aqours (9)**<br>
+高海 千歌 · 桜内 梨子 · 松浦 果南 · 黒澤 ダイヤ · 渡辺 曜 · 津島 善子 · 国木田 花丸 · 小原 鞠莉 · 黒澤 ルビィ
+
+**虹ヶ咲 (12)**<br>
+上原 歩夢 · 中須 かすみ · 桜坂 しずく · 朝香 果林 · 宮下 愛 · 近江 彼方 · 優木 せつ菜 · エマ・ヴェルデ · 天王寺 璃奈 · 三船 栞子 · ミア・テイラー · 鐘 嵐珠
+
+**Liella! (11)**<br>
+澁谷 かのん · 唐 可可 · 嵐 千砂都 · 平安名 すみれ · 葉月 恋 · 桜小路 きな子 · 米女 メイ · 若菜 四季 · 鬼塚 夏美 · ウィーン・マルガレーテ · 鬼塚 冬毬
+
+**蓮ノ空 (11)**<br>
+日野下 花帆 · 村野 さやか · 乙宗 梢 · 夕霧 綴理 · 大沢 瑠璃乃 · 藤島 慈 · 百生 吟子 · 徒町 小鈴 · 安養寺 姫芽 · セラス 柳田 リリエンフェルト · 桂城 泉
+
+</details>
 
 ---
 
-非公式ファンアプリです。 · 非官方同人应用。 · Unofficial fan app.
-
-このリポジトリは APK の配布専用です。仅提供安装包，暂不开放源码。The application source code is not published here.
+非公式ファンアプリです。ここでは APK と使い方をご案内しています。ソースコードは公開していません。
